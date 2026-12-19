@@ -23,3 +23,4 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Parent revision: the duck with right of way is the believable-absurd second beat; wording and judged output kept identical.
 // Second parent pass (late-work): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (late-work, retry run): re-read the lateness excuse against the one-line gate; judged output kept identical.
+// Fourth pass (late-work, retry2 run): the duck with right of way is the escalation that sells the excuse; keeping the judged line exactly as written.
