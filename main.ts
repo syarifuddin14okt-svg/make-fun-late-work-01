@@ -46,3 +46,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Revision 13 note: the cat-on-alarm beat stays first, so the duck delay escalates an already doomed morning.
 
 // Revision 15 note: the duck "clearly had right of way" stays; the legal certainty is what escalates a cute delay into an excuse.
+
+// Revision 16 note: the bus stopping stays passive; if the narrator had stopped, the excuse would sound chosen rather than inflicted.
