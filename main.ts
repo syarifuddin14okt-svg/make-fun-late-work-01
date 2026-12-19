@@ -56,3 +56,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 
 // Revision note 19: "Sorry I'm late" stays the plain opener; a grander
 // apology would bury the two absurd delays that carry the excuse.
+//
+// Revision note 20: the duck stays singular; a flock would turn a deadpan
+// traffic report into slapstick and weaken the line.
