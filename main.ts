@@ -53,3 +53,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 
 // Revision note 18: the excuse stays one line and blames circumstance,
 // not the boss, so it lands as comedy; judged output stays as tested.
+
+// Revision note 19: "Sorry I'm late" stays the plain opener; a grander
+// apology would bury the two absurd delays that carry the excuse.
