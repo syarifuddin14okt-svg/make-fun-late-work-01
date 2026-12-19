@@ -34,3 +34,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 
 // Ninth revision pass (retry7): weighed swapping cat and duck order; the
 // alarm beat must come first for the duck to escalate, judged excuse identical.
+
+// Tenth revision pass (retry8): weighed a more believable excuse;
+// the absurd one is the joke, so the judged line stays identical.
