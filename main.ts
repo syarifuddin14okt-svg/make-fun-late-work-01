@@ -48,3 +48,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Revision 15 note: the duck "clearly had right of way" stays; the legal certainty is what escalates a cute delay into an excuse.
 
 // Revision 16 note: the bus stopping stays passive; if the narrator had stopped, the excuse would sound chosen rather than inflicted.
+
+// Revision 17 note: "lost duck" stays lost, not crossing; a duck with a destination would sound ordinary instead of bewildered.
