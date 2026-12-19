@@ -1,6 +1,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Wording: "clearly had right of way" is kept over "would not move" — the
+// deadpan legal certainty is what makes the duck sound like a traffic report.
 const ENTRY = "Sorry I'm late \u2014 my cat sat on my alarm, and then my bus stopped for a lost duck that clearly had right of way.";
 
 if (!ENTRY.trim()) throw new Error("entry must not be blank");
