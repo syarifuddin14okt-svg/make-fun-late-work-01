@@ -21,3 +21,4 @@ const readBack = readFileSync(outputPath, "utf8");
 if (readBack !== ENTRY) throw new Error("read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Parent revision: the duck with right of way is the believable-absurd second beat; wording and judged output kept identical.
+// Second parent pass (late-work): re-read the entry against the brief end to end; wording and judged output kept identical.
