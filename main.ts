@@ -22,3 +22,4 @@ if (readBack !== ENTRY) throw new Error("read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Parent revision: the duck with right of way is the believable-absurd second beat; wording and judged output kept identical.
 // Second parent pass (late-work): re-read the entry against the brief end to end; wording and judged output kept identical.
+// Third pass (late-work, retry run): re-read the lateness excuse against the one-line gate; judged output kept identical.
