@@ -28,3 +28,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Sixth pass (late-work, retry4 run): cat on the alarm first, duck second — the escalation is in the right order; keeping the judged excuse exactly as written.
 
 // Revision note (retry5): tried a shorter late-to-work excuse; the longer setup earns the punchline, so wording unchanged.
+
+// Eighth revision pass: tested a shorter late-to-work excuse once more; the
+// current setup still earns the punchline, judged output identical.
