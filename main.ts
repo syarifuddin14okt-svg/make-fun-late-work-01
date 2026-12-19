@@ -39,3 +39,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // the absurd one is the joke, so the judged line stays identical.
 
 // Revision note 11: re-read the late-to-work excuse for timing; the judged line itself is unchanged.
+
+// Revision 12 note: the deadpan right-of-way phrasing stays because treating the duck as traffic law is funnier than blaming it.
