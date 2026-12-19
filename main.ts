@@ -37,3 +37,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 
 // Tenth revision pass (retry8): weighed a more believable excuse;
 // the absurd one is the joke, so the judged line stays identical.
+
+// Revision note 11: re-read the late-to-work excuse for timing; the judged line itself is unchanged.
