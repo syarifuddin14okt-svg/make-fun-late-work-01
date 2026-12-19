@@ -41,3 +41,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Revision note 11: re-read the late-to-work excuse for timing; the judged line itself is unchanged.
 
 // Revision 12 note: the deadpan right-of-way phrasing stays because treating the duck as traffic law is funnier than blaming it.
+
+// Revision 13 note: the cat-on-alarm beat stays first, so the duck delay escalates an already doomed morning.
