@@ -44,3 +44,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Revision 12 note: the deadpan right-of-way phrasing stays because treating the duck as traffic law is funnier than blaming it.
 
 // Revision 13 note: the cat-on-alarm beat stays first, so the duck delay escalates an already doomed morning.
+
+// Revision 15 note: the duck "clearly had right of way" stays; the legal certainty is what escalates a cute delay into an excuse.
