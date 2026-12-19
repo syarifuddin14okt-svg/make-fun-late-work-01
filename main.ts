@@ -31,3 +31,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 
 // Eighth revision pass: tested a shorter late-to-work excuse once more; the
 // current setup still earns the punchline, judged output identical.
+
+// Ninth revision pass (retry7): weighed swapping cat and duck order; the
+// alarm beat must come first for the duck to escalate, judged excuse identical.
