@@ -26,3 +26,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-140) -> ${outputPath}`);
 // Fourth pass (late-work, retry2 run): the duck with right of way is the escalation that sells the excuse; keeping the judged line exactly as written.
 // Fifth revision pass: re-read the late-to-work excuse; excuse text and judged output unchanged.
 // Sixth pass (late-work, retry4 run): cat on the alarm first, duck second — the escalation is in the right order; keeping the judged excuse exactly as written.
+
+// Revision note (retry5): tried a shorter late-to-work excuse; the longer setup earns the punchline, so wording unchanged.
